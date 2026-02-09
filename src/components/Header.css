@@ -27,6 +27,7 @@
 .nav-logo {
     display: flex;
     align-items: center;
+    gap: var(--spacing-sm);
 }
 
 .logo {
@@ -39,10 +40,45 @@
     transform: scale(1.05);
 }
 
+.brand-name {
+    font-size: 1.25rem;
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text-primary);
+    white-space: nowrap;
+}
+
 .nav-links {
     display: flex;
     align-items: center;
-    gap: var(--spacing-md);
+    gap: var(--spacing-lg);
+}
+
+.nav-link {
+    color: var(--color-text-secondary);
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: var(--font-weight-medium);
+    transition: all var(--transition-base);
+    position: relative;
+}
+
+.nav-link:hover {
+    color: var(--color-text-primary);
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--color-primary);
+    transition: width var(--transition-base);
+}
+
+.nav-link:hover::after {
+    width: 100%;
 }
 
 .mobile-menu-toggle {
@@ -66,6 +102,10 @@
 @media (max-width: 768px) {
     .header-scrolled .logo {
         height: 40px;
+    }
+
+    .brand-name {
+        font-size: 1rem;
     }
 
     .mobile-menu-toggle {
@@ -94,6 +134,12 @@
         transform: translateY(0);
         opacity: 1;
         pointer-events: all;
+    }
+
+    .nav-link {
+        width: 100%;
+        text-align: center;
+        padding: var(--spacing-sm) 0;
     }
 
     .nav-links button {

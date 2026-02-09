@@ -29,6 +29,7 @@ const Header: React.FC = () => {
                 <nav className="nav">
                     <div className="nav-logo">
                         <img src="/logo_trade.png" alt="TradeIT Solutions" className="logo" />
+                        <span className="brand-name">TradeIT Solutions</span>
                     </div>
 
                     <button
@@ -42,11 +43,20 @@ const Header: React.FC = () => {
                     </button>
 
                     <div className={`nav-links ${mobileMenuOpen ? 'nav-links-open' : ''}`}>
+                        <a href="#benefits" className="nav-link" onClick={() => scrollToSection('benefits')}>
+                            Benefits
+                        </a>
+                        <a href="#features" className="nav-link" onClick={() => scrollToSection('features')}>
+                            Features
+                        </a>
+                        <a href="#join" className="nav-link" onClick={() => scrollToSection('hero')}>
+                            Join
+                        </a>
                         <Button variant="outline" size="medium" onClick={() => scrollToSection('hero')}>
                             Sign In
                         </Button>
                         <Button variant="primary" size="medium" onClick={() => scrollToSection('hero')}>
-                            Join
+                            Join Now
                         </Button>
                     </div>
                 </nav>

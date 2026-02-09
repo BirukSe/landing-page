@@ -8,20 +8,23 @@ const Hero: React.FC = () => {
             <div className="hero-background"></div>
             <div className="container">
                 <div className="hero-content">
-                    <div className="hero-logo">
-                        <img src="/logo_trade.png" alt="TradeIT Solutions" />
+                    <div className="hero-badge">
+                        Accelerated Residency Program
                     </div>
                     <h1 className="hero-title">
-                        Welcome to <span className="gradient-text">TradeIT Solutions</span>
-                        <br />
-                        Accelerated Residency
+                        Master the Art of <span className="gradient-text">Trading</span>
                     </h1>
                     <p className="hero-subtitle">
-                        Sign in to check out my Mighty Network
+                        Real education for real traders. Join our community of learners and gain
+                        <br />
+                        practical skills through live workshops, expert mentorship, and advanced technology.
                     </p>
                     <div className="hero-cta">
-                        <Button variant="secondary" size="large">
-                            Join
+                        <Button variant="primary" size="large">
+                            Join the Program →
+                        </Button>
+                        <Button variant="outline" size="large">
+                            Learn More
                         </Button>
                     </div>
                 </div>
