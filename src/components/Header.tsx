@@ -43,13 +43,13 @@ const Header: React.FC = () => {
                     </button>
 
                     <div className={`nav-links ${mobileMenuOpen ? 'nav-links-open' : ''}`}>
-                        <a href="#benefits" className="nav-link" onClick={() => scrollToSection('benefits')}>
+                        <a className="nav-link" onClick={(e) => { e.preventDefault(); scrollToSection('benefits'); }}>
                             Benefits
                         </a>
-                        <a href="#features" className="nav-link" onClick={() => scrollToSection('features')}>
+                        <a className="nav-link" onClick={(e) => { e.preventDefault(); scrollToSection('features'); }}>
                             Features
                         </a>
-                        <a href="#join" className="nav-link" onClick={() => scrollToSection('hero')}>
+                        <a className="nav-link" onClick={(e) => { e.preventDefault(); scrollToSection('hero'); }}>
                             Join
                         </a>
                         <Button variant="outline" size="medium" onClick={() => scrollToSection('hero')}>
